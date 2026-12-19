@@ -1,0 +1,27 @@
+{
+  "external_2026_mathematics_entries_verified": [
+    "Bello-Hernández–Benito–Fernández",
+    "Cao–Xu",
+    "Chamberland",
+    "Dahan",
+    "Fuchs–Hsu–Rickards–Schindler–Stange",
+    "Jiang (withdrawn)",
+    "Pomerance–Weingartner",
+    "Xu"
+  ],
+  "additional_verified": [
+    "Mihnea–Bogdan (2025)",
+    "DeVos (2014)",
+    "Kneser (1953)",
+    "Gao–Li–Peng–Sun (2008)"
+  ],
+  "scope_note": "The supplied closing note does not enumerate its claimed eleven2026 entries. All eight external2026 mathematical entries identifiable in the current bibliography were checked directly against primary arXiv or journal sources. This is not an originality audit.",
+  "self_citations": {
+    "6984540": "Title, author, year and DOI verified through Crossref deposited metadata.",
+    "7671945": "Title, author, year and DOI verified through Crossref deposited metadata.",
+    "6984479": "archive403; Crossref429; author-supplied citation retained without a claim of independent metadata verification.",
+    "7672043": "archive403; Crossref429; author-supplied citation retained without a claim of independent metadata verification."
+  },
+  "reference_ordinal": "Entry26 cannot be mapped conclusively from the unnumbered current bibliography alone; the explicit unverified-antecedent note is attached to Gao etal2008. Delete the obsolete ordinal, preserve the substantive limitation without asserting the original mapping.",
+  "local_receipts": "primary_sources/arxiv_metadata_receipts.json; primary_sources/archive_metadata_receipts.json; primary_sources/archive_crossref_receipts.json"
+}

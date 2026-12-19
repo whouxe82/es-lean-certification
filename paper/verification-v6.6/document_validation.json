@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "pages": 52,
+  "changed_ooxml_parts": [
+    "word/document.xml",
+    "word/media/image5.png",
+    "docProps/core.xml"
+  ],
+  "unchanged_ooxml_parts": 22,
+  "style_definitions_unchanged": true,
+  "section_geometry_unchanged": true,
+  "headers_footers_unchanged": true,
+  "figures_1_to_4_unchanged": true,
+  "figure_5_layout_preserved": true,
+  "toc_entries_verified": 39,
+  "visual_review": "Every page 1–52 reviewed at full size; changed pages rechecked after corrections.",
+  "flow_fixes": [
+    "Table 5 caption kept with its table",
+    "Figure 3 kept with its caption",
+    "C3 empty-set condition expressed in equivalent words to avoid a fallback-glyph rendering defect",
+    "Final repository reference shortened to avoid a two-line final page"
+  ],
+  "sha256": {
+    "Houze_ES_Conjecture_v6.6.docx": "ec201a699a3b550bc8de4f2ac67af03154f6133ee5f58759f84bea6da685804c",
+    "Houze_ES_Conjecture_v6.6.pdf": "5bbcda9a810df16b7fd1137d40741fa85e1f1b013336c140e078cf4df15c8a68"
+  }
+}

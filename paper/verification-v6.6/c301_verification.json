@@ -1,0 +1,177 @@
+{
+  "status": "PASS",
+  "actual_prime_examples": [
+    {
+      "p": 60649,
+      "p_is_prime": true,
+      "d": 19,
+      "m": 1,
+      "p_mod_840": 169,
+      "p_mod_d": 1,
+      "x": 15167,
+      "prime_factors": [
+        29,
+        523
+      ],
+      "factor_residues": [
+        10,
+        10
+      ],
+      "factor_jacobi_symbols": [
+        -1,
+        -1
+      ],
+      "channel_I_target": 14,
+      "channel_II_target": 14,
+      "all_divisors_of_x_squared": [
+        1,
+        29,
+        523,
+        841,
+        15167,
+        273529,
+        439843,
+        7932341,
+        230037889
+      ],
+      "all_divisor_residues": [
+        1,
+        10,
+        10,
+        5,
+        5,
+        5,
+        12,
+        12,
+        6
+      ],
+      "channel_I_witnesses": [],
+      "channel_II_witnesses": [],
+      "success": false
+    },
+    {
+      "p": 347929,
+      "p_is_prime": true,
+      "d": 19,
+      "m": 1,
+      "p_mod_840": 169,
+      "p_mod_d": 1,
+      "x": 86987,
+      "prime_factors": [
+        37,
+        2351
+      ],
+      "factor_residues": [
+        18,
+        14
+      ],
+      "factor_jacobi_symbols": [
+        -1,
+        -1
+      ],
+      "channel_I_target": 14,
+      "channel_II_target": 14,
+      "all_divisors_of_x_squared": [
+        1,
+        37,
+        1369,
+        2351,
+        86987,
+        3218519,
+        5527201,
+        204506437,
+        7566738169
+      ],
+      "all_divisor_residues": [
+        1,
+        18,
+        1,
+        14,
+        5,
+        14,
+        6,
+        13,
+        6
+      ],
+      "channel_I_witnesses": [
+        2351,
+        3218519
+      ],
+      "channel_II_witnesses": [
+        2351,
+        3218519
+      ],
+      "success": true
+    }
+  ],
+  "criterion_residue_cases": 6990,
+  "formal_m1_validation": {
+    "formal_scope_only": true,
+    "checked_primes": [
+      3,
+      7,
+      11,
+      19,
+      23,
+      31,
+      43,
+      47,
+      59,
+      67,
+      71,
+      79,
+      83,
+      103,
+      107,
+      127,
+      131,
+      139,
+      151,
+      163,
+      167,
+      179,
+      191,
+      199
+    ],
+    "m_equals_1_small_modulus_outcomes": {
+      "3": {
+        "1": [
+          true
+        ]
+      },
+      "7": {
+        "1": [
+          false,
+          true
+        ],
+        "2": [
+          true
+        ],
+        "4": [
+          true
+        ]
+      },
+      "11": {
+        "1": [
+          false,
+          true
+        ],
+        "3": [
+          true
+        ],
+        "4": [
+          false,
+          true
+        ],
+        "5": [
+          true
+        ],
+        "9": [
+          false,
+          true
+        ]
+      }
+    }
+  },
+  "scope": "No infinite prime-realization claim is made."
+}

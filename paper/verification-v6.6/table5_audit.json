@@ -1,0 +1,105 @@
+{
+  "source": "es-xyz-validated/01-census-channel-depth/census_output_6e7_claude.json",
+  "source_sha256": "4ec6e889ad7765307aeeeeaf8347fb0cd91b764fa0e8e343977aa9bedc0ef596",
+  "total": 444820,
+  "rows": [
+    {
+      "depth": 3,
+      "count": 263317,
+      "cumulative": 263317,
+      "cumulative_share_percent": "59.20%"
+    },
+    {
+      "depth": 7,
+      "count": 146959,
+      "cumulative": 410276,
+      "cumulative_share_percent": "92.23%"
+    },
+    {
+      "depth": 11,
+      "count": 22312,
+      "cumulative": 432588,
+      "cumulative_share_percent": "97.25%"
+    },
+    {
+      "depth": 15,
+      "count": 4852,
+      "cumulative": 437440,
+      "cumulative_share_percent": "98.34%"
+    },
+    {
+      "depth": 19,
+      "count": 3971,
+      "cumulative": 441411,
+      "cumulative_share_percent": "99.23%"
+    },
+    {
+      "depth": 23,
+      "count": 2206,
+      "cumulative": 443617,
+      "cumulative_share_percent": "99.73%"
+    },
+    {
+      "depth": 27,
+      "count": 396,
+      "cumulative": 444013,
+      "cumulative_share_percent": "99.82%"
+    },
+    {
+      "depth": 31,
+      "count": 572,
+      "cumulative": 444585,
+      "cumulative_share_percent": "99.95%"
+    },
+    {
+      "depth": 35,
+      "count": 67,
+      "cumulative": 444652,
+      "cumulative_share_percent": "99.96%"
+    },
+    {
+      "depth": 39,
+      "count": 88,
+      "cumulative": 444740,
+      "cumulative_share_percent": "99.98%"
+    },
+    {
+      "depth": 43,
+      "count": 18,
+      "cumulative": 444758,
+      "cumulative_share_percent": "99.99%"
+    },
+    {
+      "depth": 47,
+      "count": 40,
+      "cumulative": 444798,
+      "cumulative_share_percent": "100.00%"
+    },
+    {
+      "depth": 51,
+      "count": 5,
+      "cumulative": 444803,
+      "cumulative_share_percent": "100.00%"
+    },
+    {
+      "depth": 55,
+      "count": 8,
+      "cumulative": 444811,
+      "cumulative_share_percent": "100.00%"
+    },
+    {
+      "depth": 59,
+      "count": 8,
+      "cumulative": 444819,
+      "cumulative_share_percent": "100.00%"
+    },
+    {
+      "depth": 107,
+      "count": 1,
+      "cumulative": 444820,
+      "cumulative_share_percent": "100.00%"
+    }
+  ],
+  "proposed_note": "Every nonzero depth row is shown; omitted admissible depths have zero counts. Cumulative shares are rounded to two decimal places, so a displayed 100.00% before depth 107 does not mean complete coverage. The population is all 444,820 primes p \u2261 1 (mod 24) below 6\u00b710\u2077.",
+  "checks": "All per-depth counts sum exactly to 444,820; all cumulative counts and shares agree with the archived JSON."
+}

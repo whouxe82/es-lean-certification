@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "population": 20513,
+  "positive_fraction_identities_checked": 41024,
+  "full_divisor_checked_primes": 68,
+  "full_divisor_point_checks": 8160,
+  "sample_selection": "first 32, 32 pseudorandom with seed20261103, four stress primes",
+  "stress_first_support_1": {
+    "196561": {
+      "B": 324,
+      "first_support_1_index": 41,
+      "first_support_1_shift": 163,
+      "within_B": true
+    },
+    "1977361": {
+      "B": 441,
+      "first_support_1_index": 595,
+      "first_support_1_shift": 2379,
+      "within_B": false
+    },
+    "5516281": {
+      "B": 529,
+      "first_support_1_index": 295,
+      "first_support_1_shift": 1179,
+      "within_B": true
+    },
+    "8803369": {
+      "B": 576,
+      "first_support_1_index": 49,
+      "first_support_1_shift": 195,
+      "within_B": true
+    }
+  },
+  "s2_rate_min_j1_40": 0.07244186613367133,
+  "s2_rate_max_j1_40": 0.6686978988933847,
+  "hashes": {
+    "recompute_profile.cpp": "a31f57483720dda9754c4fae27ccfac0173f99d02e39a0832b6739d01eae3a7d",
+    "validate_profile.py": "f9c9ed2bd2bf414c709b8933db93daf3c13c878002d2ed9eebda9cf80be22021",
+    "profile_exact.csv": "d441ee56e4fbd97bf92405e55c702a8cbd4206d61362230bc38ad606d840294b",
+    "profile_first_witnesses.csv": "e0f607567c0da3197939b200a811f12a63c651322bd13fdae46a108fa8230271"
+  }
+}

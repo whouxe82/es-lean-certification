@@ -1,0 +1,139 @@
+[
+  {
+    "original_docx_xml_paragraph_index": 841,
+    "search": "Bello-Hernández, M., Benito, M., and Fernández, E. (2026). A divisor parametrization for the Erdős–Straus conjecture. arXiv:2606.10922.",
+    "replacement": "Bello-Hernández, M., Benito, M., and Fernández, E. (2026). A divisor parametrization for the Erdős–Straus conjecture. arXiv:2606.10922, version 1, 9 June 2026.",
+    "primary_sources": [
+      "https://arxiv.org/abs/2606.10922"
+    ],
+    "verification": "Primary arXiv HTML retrieved directly; title, all authors and submission date verified."
+  },
+  {
+    "original_docx_xml_paragraph_index": 845,
+    "search": "Cao, Y., and Xu, X. (2026). Prime numbers of the form 24m+1 and Erdös–Straus conjecture. arXiv:2610.32302 (23 Oct 2026). (Cited in the Charter as leaving universal coverage unproved.)",
+    "replacement": "Cao, Y., and Xu, X. (2026). Prime numbers of the form 24m+1 and Erdös–Straus conjecture. arXiv:2610.32302, version 1, 23 October 2026.",
+    "primary_sources": [
+      "https://arxiv.org/abs/2610.32302"
+    ],
+    "verification": "Primary arXiv HTML confirms Yichuan Cao and Xiaoping Xu, title, ID and date."
+  },
+  {
+    "original_docx_xml_paragraph_index": 846,
+    "search": "Chamberland, M. (2026). The Erdős–Straus conjecture and the structure of primes. Integers 26, #A42 (received 22 Oct 2025, accepted 25 Feb 2026, published 3 Apr 2026). (Type II characterization p = qr − 4s₁s₂; the Prime Representation Conjecture.)",
+    "replacement": "Chamberland, M. (2026). The Erdős–Straus conjecture and the structure of primes. Integers 26, #A42, 1–7. doi:10.5281/zenodo.19403738.",
+    "primary_sources": [
+      "https://math.colgate.edu/~integers/aa42/aa42.pdf"
+    ],
+    "verification": "Journal PDF confirms title, author, year, article number, pages, DOI and publication date 3 April 2026."
+  },
+  {
+    "original_docx_xml_paragraph_index": 847,
+    "search": "Dahan, B. (2026). Sieve dimension and search depth for the Erdős–Straus conjecture, n ≡ 1 (mod 24). arXiv:2608.24035. (Theorem 4.14: ≍ N/(log N)^{3/2} primes failing both branches at shift 7, via Fuchs et al. Lemma 4.22 and the concluding question on its constant: §4.10.)",
+    "replacement": "Dahan, B. (2026). Sieve dimension and search depth for the Erdős–Straus conjecture, n ≡ 1 (mod 24). arXiv:2608.24035, version 1, 25 August 2026.",
+    "primary_sources": [
+      "https://arxiv.org/abs/2608.24035"
+    ],
+    "verification": "Primary arXiv HTML confirms Benjamin Dahan, title, ID and date. This is metadata verification, not a full proof or originality audit."
+  },
+  {
+    "original_docx_xml_paragraph_index": 849,
+    "search": "DeVos, M. (2014). A short proof of Kneser's addition theorem for abelian groups. In: Combinatorial and Additive Number Theory: CANT 2011 and 2012, Springer Proceedings in Mathematics & Statistics 101, 39–41. (Short proof of the dependency of Proposition B, §4.11; entry confirmed by the citation tool, 31 Oct 2026.)",
+    "replacement": "DeVos, M. (2014). A short proof of Kneser's addition theorem for abelian groups. In M. B. Nathanson (Ed.), Combinatorial and Additive Number Theory: CANT 2011 and 2012, Springer Proceedings in Mathematics & Statistics 101, 39–41. doi:10.1007/978-1-4939-1601-6_3.",
+    "primary_sources": [
+      "https://link.springer.com/chapter/10.1007/978-1-4939-1601-6_3",
+      "https://arxiv.org/abs/1303.3539"
+    ],
+    "verification": "Publisher confirms 2014, Matt DeVos, book, series, volume, pages, editor and DOI; arXiv precursor submitted 14 March 2013. Keep this one DeVos entry."
+  },
+  {
+    "original_docx_xml_paragraph_index": 852,
+    "search": "Fuchs, E., Hsu, C., Rickards, J., Schindler, D., and Stange, K. E. (2026). Primes represented by shifted quadratic forms: on primitivity and congruence classes. Acta Arithmetica 222(4), 371–391, doi:10.4064/aa250502-24-10 (online 26 Feb 2026); arXiv:2504.20289. (Theorem 1.1: dependency of Theorem U(a′); statement verified on arXiv, proof not audited within the line.)",
+    "replacement": "Fuchs, E., Hsu, C., Rickards, J., Schindler, D., and Stange, K. E. (2026). Primes represented by shifted quadratic forms: on primitivity and congruence classes. Acta Arithmetica 222(4), 371–391. doi:10.4064/aa250502-24-10; arXiv:2504.20289.",
+    "primary_sources": [
+      "https://www.impan.pl/en/publishing-house/journals-and-series/acta-arithmetica/online/116332/primes-represented-by-shifted-quadratic-forms-on-primitivity-and-congruence-classes",
+      "https://www.impan.pl/en/publishing-house/journals-and-series/acta-arithmetica/all/222/4",
+      "https://arxiv.org/abs/2504.20289"
+    ],
+    "verification": "Publisher confirms journal metadata and online date 26 February 2026; arXiv confirms all five names and submission 28 April 2025. Dependency qualifiers stay in the theorem, not the bibliography."
+  },
+  {
+    "original_docx_xml_paragraph_index": 853,
+    "search": "Gao, W., Li, Y., Peng, J., and Sun, F. (2008). Subsums of a zero-sum free subset of an abelian group. Electronic Journal of Combinatorics 15(1), #R116, doi:10.37236/840. [Named in GPT correction E13 as the additive-combinatorics antecedent (subsequence-sum compression) of the composite-moduli compression theorem; the identification of its Theorem 3.2(3) with that antecedent has not been verified. An independent citation check found no Erdős–Straus paper by these authors, consistent with the antecedent being combinatorial rather than about the conjecture.]",
+    "replacement": "Gao, W., Li, Y., Peng, J., and Sun, F. (2008). Subsums of a zero-sum free subset of an abelian group. Electronic Journal of Combinatorics 15(1), #R116. doi:10.37236/840.",
+    "primary_sources": [
+      "https://www.combinatorics.org/ojs/index.php/eljc/article/view/v15i1r116",
+      "https://www.combinatorics.org/ojs/index.php/eljc/article/viewFile/v15i1r116/pdf/"
+    ],
+    "verification": "Publisher confirms metadata. Primary PDF Theorem 3.2 has no part (3) and concerns a squarefree zero-sum-free sequence of length 4–7 containing an order-2 element. Do not present it as a verified compression antecedent."
+  },
+  {
+    "original_docx_xml_paragraph_index": 857,
+    "search": "Jiang, X. (2026). Counting Type I and Type II solutions of the Erdős–Straus equation: concentration, local obstructions, and a pointwise comparison. arXiv:2609.09204, withdrawn by the author 13 Sep 2026 (v2). Bibliographic lead only.",
+    "replacement": "Jiang, X. (2026). Counting Type I and Type II solutions of the Erdos–Straus equation: concentration, local obstructions, and a pointwise comparison. arXiv:2609.09204, version 2, withdrawn 13 September 2026.",
+    "primary_sources": [
+      "https://arxiv.org/abs/2609.09204"
+    ],
+    "verification": "Primary arXiv HTML confirms Xinyang Jiang, exact title, v1 5 September 2026 and v2 withdrawn 13 September 2026. Retain withdrawal as publication status; no theorem depends on this withdrawn item."
+  },
+  {
+    "original_docx_xml_paragraph_index": 858,
+    "search": "Kneser, M. (1953). Abschätzung der asymptotischen Dichte von Summenmengen. Mathematische Zeitschrift 58, 459–484. DeVos, M. (2014). A short proof of Kneser's addition theorem for abelian groups. In: Combinatorial and Additive Number Theory (CANT 2011 and 2012), Springer Proceedings in Mathematics & Statistics 101, 39–41. (Dependency of Proposition B, §4.11; CONDITIONAL under the Charter until audited. Bibliographic details to be confirmed by the citation tool before posting.) (Dependency of Proposition B, §4.11; CONDITIONAL under the Charter until audited. Entry confirmed by the citation tool, 31 Oct 2026.)",
+    "replacement": "Kneser, M. (1953). Abschätzung der asymptotischen Dichte von Summenmengen. Mathematische Zeitschrift 58, 459–484. doi:10.1007/BF01174162.",
+    "primary_sources": [
+      "https://link.springer.com/article/10.1007/BF01174162"
+    ],
+    "verification": "Publisher confirms exact metadata. Remove the appended duplicate DeVos entry and both process notes; Kneser dependency status remains in §4.11."
+  },
+  {
+    "original_docx_xml_paragraph_index": 861,
+    "search": "Mihnea, Spiridon, and Dumitru, Bogdan C. (2025). Further verification and empirical evidence for the Erdős–Straus conjecture. arXiv:2509.00128 (29 Aug 2025). (Verification to 10¹⁸.) [Author names given in full as on the title page. The second author's surname is unsettled between sources: Pomerance–Weingartner, Dahan and the Erdős Problems bibliography cite Mihnea and Dumitru; the arXiv metadata is reported to index him under Bogdan. To be confirmed before posting.]",
+    "replacement": "Mihnea, S., and Bogdan, D. C. (2025). Further verification and empirical evidence for the Erdős–Straus conjecture. arXiv:2509.00128, 29 August 2025.",
+    "primary_sources": [
+      "https://arxiv.org/abs/2509.00128"
+    ],
+    "verification": "ArXiv explicitly lists Spiridon Mihnea and Dumitru C. Bogdan, and citation metadata uses family names Mihnea and Bogdan. Correct the surname and delete the pending-author-name note."
+  },
+  {
+    "original_docx_xml_paragraph_index": 864,
+    "search": "Pomerance, C., and Weingartner, A. (2026). Exceptions to the Erdős–Straus–Schinzel conjecture. Ramanujan Journal 69(2), art. 31, doi:10.1007/s11139-025-01312-2 (online 14 Jan 2026); arXiv:2511.16817 (v2, 15 Jan 2026). (Introduction: Obláth's criterion and the O(N/(log N)^{3/2}) bound on exceptional primes; Theorems 1.1, 1.3.)",
+    "replacement": "Pomerance, C., and Weingartner, A. (2026). Exceptions to the Erdős–Straus–Schinzel conjecture. Ramanujan Journal 69, article 31. doi:10.1007/s11139-025-01312-2; arXiv:2511.16817, version 2, 15 January 2026.",
+    "primary_sources": [
+      "https://link.springer.com/article/10.1007/s11139-025-01312-2",
+      "https://arxiv.org/abs/2511.16817"
+    ],
+    "verification": "Publisher verifies title, authors, volume, article number and publication 14 January 2026; arXiv confirms revision 15 January 2026."
+  },
+  {
+    "original_docx_xml_paragraph_index": 868,
+    "search": "Xu, X. (2026). Congruence classes of supporting the Erdös–Straus conjecture I: tame solutions. arXiv:2605.23601 (v1 22 May 2026; v2 19 Sep 2026).",
+    "replacement": "Xu, X. (2026). Congruence classes of supporting the Erdös–Straus conjecture I: tame solutions. arXiv:2605.23601, version 2, 19 September 2026.",
+    "primary_sources": [
+      "https://arxiv.org/abs/2605.23601"
+    ],
+    "verification": "Primary arXiv metadata confirms Xiaoping Xu, exact title wording, v1 22 May 2026 and v2 19 September 2026."
+  },
+  {
+    "original_docx_xml_paragraph_index": 869,
+    "search": "The mathlib Community. Mathlib: the Lean 4 mathematical library. Dirichlet's theorem on primes in arithmetic progressions: Nat.setOf_prime_and_eq_mod_infinite, Mathlib/NumberTheory/LSeries/PrimesInAP.lean (the pinned build of the certification package compiles against this declaration); quadratic reciprocity (ZMod.quadratic_reciprocity) and Jacobi-symbol declarations used as audited dependencies. (An independent citation check reported the Dirichlet declaration absent, having consulted Mathlib/NumberTheory/PrimesCongruentOne.lean, which holds only the Euclid-style result for p ≡ 1 mod k; the LSeries module is the correct location.)",
+    "replacement": "The mathlib Community. Mathlib: the Lean 4 mathematical library. Dirichlet's theorem on primes in arithmetic progressions: Nat.setOf_prime_and_eq_mod_infinite, Mathlib/NumberTheory/LSeries/PrimesInAP.lean; quadratic reciprocity: legendreSym.quadratic_reciprocity and jacobiSym.quadratic_reciprocity. The pinned dependency versions are recorded with the certification package.",
+    "primary_sources": [],
+    "verification": "Declarations verified against the deposited Literature.lean and upstream Mathlib at pinned commit c44e0c8ee63ca166450922a373c7409c5d26b00b."
+  },
+  {
+    "original_docx_xml_paragraph_index": 874,
+    "search": "Houze, W. C. (2026). Sharp Exit Bounds for the Critical Sturmian Parity Word of the 3x+1 Map, with an Effective 2-adic Approximation Bound. archive 7671945 (posted 26 Oct 2026). Houze, W. C. (2026). The \"Demos\" Populi of Logical Thought. archive 7672043 (submitted 26 Oct 2026; abstract page to be confirmed by the author).",
+    "replacement": "Houze, W. C. (2026). Sharp Exit Bounds for the Critical Sturmian Parity Word of the 3x+1 Map, with an Effective 2-adic Approximation Bound. archive 7671945, Essay 7671945.\nHouze, W. C. (2026). The \"Demos\" Populi of Logical Thought. archive 7672043, Essay 7672043.",
+    "primary_sources": [
+      "https://github.com",
+      "https://github.com"
+    ],
+    "verification": "Collatz title/author/2026/DOI confirmed via publisher-deposited Crossref metadata. Demos title is retained as author-supplied: archive returned403 and Crossref429; do not call its title independently verified. Delete pending-posting instruction; split the two entries into separate paragraphs if compatible with preserving the bibliography style."
+  },
+  {
+    "original_docx_xml_paragraph_index": 877,
+    "search": "Bibliographic data were checked by Claude against arXiv, publisher and Erdős Problems pages on 29 October 2026, and independently re-checked by a citation tool (Perplexity) on 30 October 2026, which confirmed 32 of 34 entries and supplied ten corrections or additions adopted above. Two of its findings were examined further and not adopted as stated: the Mathlib Dirichlet declaration does exist (see that entry); the second author of the 10¹⁸ verification is given with full names pending confirmation. Entry 26 remains an unverified antecedent. A second citation-tool check on 31 October 2026 (version 6.3) confirmed the pre-2026 entries and the Kneser and DeVos entries, and asked for the alphabetical placement of the Gao and Kneser entries (done) and for a live check of the eleven 2026 arXiv and journal entries before posting; its one substantive proposal, to change the Elsholtz–Tao page range to 501–523, was not adopted — the published range is 50–105.",
+    "replacement": "",
+    "primary_sources": [],
+    "verification": "Delete closing bibliographic workflow paragraph from References. It is a process history, not a citation. No reference is numbered Entry26 in this edition. Preserve relevant uncertainty in §3.3 using the separate proposed prose note, without inventing which former ordinal it represented."
+  }
+]

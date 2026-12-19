@@ -1,0 +1,95 @@
+{
+  "verdict": "Core density, corrected C3-01 and inserted bridge/HD/HN definitions pass. Remaining concrete issue is scope of the divisor covering reformulation and its dependent summaries.",
+  "source_scope": {
+    "Proposition 2.1": "Exact iff: positive ES completion for p/4 < x < 3p/4, d=4x−p, is equivalent to an arbitrary divisor of x² satisfying either channel congruence.",
+    "Appendix A.1 Lemmas 1 and 2": "Exact proofs of the two channels, throughout 0<d<2p.",
+    "Appendix A.1 Lemma 3": "A prime-factor iff exists specifically at d=3 on p≡1 mod24.",
+    "Appendix A.1 Lemma 4": "Only a sufficient prime-power criterion; not a necessary one.",
+    "Section 4.6": "No independent full-mask equivalence or proof of a universal O(log p) shift bound is stated. The census is finite.",
+    "Appendix B compute.py description": "Computes all divisor residues, not only individual prime or prime-power residues."
+  },
+  "counterexample_to_necessity_of_prime_power_witness": {
+    "p": 1009,
+    "p_mod_840": 169,
+    "d": 23,
+    "x": 258,
+    "factorization": {
+      "2": 1,
+      "3": 1,
+      "43": 1
+    },
+    "target_I_normalized": 17,
+    "target_I_untransformed": 15,
+    "target_II": 18,
+    "prime_power_residues": [
+      2,
+      3,
+      4,
+      9,
+      20
+    ],
+    "channel_II_witness": 18,
+    "positive_ES_triple": [
+      258,
+      12108,
+      173548
+    ],
+    "explanation": "18 = 2·3² divides 258² and equals −258 modulo 23. No allowed prime power divisor has either channel target residue, in either form of Channel I."
+  },
+  "replacements": [
+    {
+      "section": "§4.6 opening paragraph",
+      "anchor": "Because no polynomial identity can cover the residual classes, a proof there must choose x by a rule that is not a polynomial in p, and Proposition 2.1 says that, whatever rule chooses x, success at that x is decided by divisibility: whether (p + d)/4 has a prime factor in a prescribed residue class modulo d. Define the channel depth D(p) as the least admissible d at which either channel fires. Then the conjecture on the residual domain is equivalent to the covering statement: for every prime p ≡ 1 (mod 24) there is d ≤ Δ(p), d ≡ 3 (mod 4), at which a channel fires, for some bound Δ. Four elementary lemmas (Appendix A.1) make this exact; in particular, for p ≡ 1 (mod 24) both channels fire at d = 3 exactly when (p + 3)/4 has a prime factor ≡ 2 (mod 3), and integers free of such factors have counting function of order X/√(log X) (Landau), which predicts a slow decay of first-channel failures: the observed fractions 44.9% (p ≤ 3·10⁶), 42.3% (2·10⁷) and 40.8% (6·10⁷) match the predicted factor to two digits (transfer of Landau's density to shifted primes is CONDITIONAL on a Bombieri–Vinogradov-type input not re-verified).",
+      "replacement": "A fixed triple of rational-coefficient polynomials cannot cover the residual classes. Proposition 2.1 gives the exact condition at a chosen admissible x_d: some divisor of x_d² must lie in one of the two target residue classes. Define the channel depth D(p) as the least admissible d at which either channel fires. The conjecture on the residual domain is equivalent to the covering statement that every prime p ≡ 1 (mod 24) has a firing shift d ≡ 3 (mod 4) with 0 < d < 2p. This uses the full admissible range; it establishes no logarithmic bound on d. Appendix A.1, Lemmas 1–2 give the exact divisor-channel equivalence, while Lemma 4 gives a sufficient prime-power subcase. In particular, for p ≡ 1 (mod 24) both channels fire at d = 3 exactly when (p + 3)/4 has a prime factor ≡ 2 (mod 3), and integers free of such factors have counting function of order X/√(log X) (Landau), which predicts a slow decay of first-channel failures: the observed fractions 44.9% (p ≤ 3·10⁶), 42.3% (2·10⁷) and 40.8% (6·10⁷) match the predicted factor to two digits (transfer of Landau's density to shifted primes is CONDITIONAL on a Bombieri–Vinogradov-type input not re-verified).",
+      "reason": "The exact criterion is arbitrary divisor congruence in the full admissible range. A prime-factor condition is not necessary, and the polynomial-triple obstruction does not by itself restrict the first denominator alone."
+    },
+    {
+      "section": "§4.6 concluding paragraph",
+      "anchor": "This is where the honest X/Y/Z reading of the line is sharpest. X and Y are complete: the reduction is exact, the lemmas are elementary, and the census is reproducible in seconds. The Z that would be needed is a pointwise sieve result: that among roughly log p specific shifted numbers (p + 3)/4, (p + 7)/4, … at least one carries a prime factor in a prescribed class. The almost-all version is known — Vaughan (1970) bounded the exceptional set below N by N/exp(c(log N)^{2/3}) by exactly this mechanism, and Pomerance and Weingartner (2026) extend it — but sieve methods of the known kind lose a positive proportion of primes at every step, and no known sieve argument shows the exceptional set is empty. Dahan's stated exponent ceiling is likewise method-specific — it concerns his witness systems under his sieve constraint, and he leaves the extension to arbitrary Type I/II witness systems open — so neither source nor this paper shows that every change of representation must fail. The line produced no such result and claims none. Two consequences were recorded in the charter: the residual classes are not resistant for want of a trick but because the trick reduces to a sieve statement sieves cannot deliver pointwise; and no refinement at fixed p (bridge, orbit, square-class) changes this, since every such criterion is a sufficient condition at one x while the open question is existence of a good x.",
+      "replacement": "The reduction to divisor-channel covering is exact, the lemmas are elementary, and the census is reproducible in seconds. One possible sufficient target would be a pointwise theorem guaranteeing a suitable prime-power witness among O(log p) initial shifts for every residual prime. That would be stronger than the equivalence over the full admissible range, and no such bound is established here. Known sieve work gives almost-all results: Vaughan (1970) bounded the exceptional set below N by N/exp(c(log N)^{2/3}), and Pomerance and Weingartner (2026) extend it; these results do not prove that the exceptional set is empty. Dahan's stated exponent ceiling is likewise method-specific: it concerns his witness systems under his sieve constraint, and he leaves the extension to arbitrary Type I/II witness systems open. Neither those sources nor this paper proves that every pointwise method or change of representation must fail. The open question is whether some admissible shift fires for every residual prime; the paper supplies sufficient criteria at individual shifts and finite census evidence.",
+      "reason": "No independent equivalence to prime-factor sieve masks or a logarithmic window is given in §4.6 or Appendix A.1. The cited almost-all results are not a general impossibility theorem for pointwise methods."
+    },
+    {
+      "section": "Abstract",
+      "anchor": "an exact reduction of the residual classes to a pointwise sieve covering statement",
+      "replacement": "an exact reduction of the residual classes to a pointwise divisor-channel covering statement over the full admissible range",
+      "reason": "Remove identification of the exact divisor equivalence with the stronger proposed sieve condition."
+    },
+    {
+      "section": "§5.1",
+      "anchor": "Section 4.6 reduces the residual domain exactly to a pointwise sieve statement that remains open.",
+      "replacement": "Section 4.6 gives an exact divisor-channel covering reformulation over the full admissible range; a suitable pointwise sieve theorem would be sufficient to establish it, but is not supplied.",
+      "reason": "Align significance with the actual equivalence."
+    },
+    {
+      "section": "§6 conclusion",
+      "anchor": "an exact reduction of the open classes to a pointwise sieve covering statement that is the known frontier of the analytic method",
+      "replacement": "an exact reduction of the open classes to a pointwise divisor-channel covering statement over the full admissible range",
+      "reason": "Align conclusion with the actual equivalence."
+    },
+    {
+      "section": "Appendix C, shift",
+      "anchor": "Only about log p shifts need examining before a solution is expected, which is why the census, the window B(p) and the hypotheses S1, S2 are all stated in terms of how many shifts a prime must try.",
+      "replacement": "The census records the first successful shift, and S1 and S2 impose their separately stated candidate window; no universal logarithmic shift bound is proved.",
+      "reason": "The S1/S2 window is based on squared bit length, not a proved O(log p) window."
+    },
+    {
+      "section": "Appendix C, covering statement",
+      "anchor": "The reformulation of the conjecture on the hard classes: for every such prime, some shift of bounded size fires. Proving it for every prime is exactly what is open.",
+      "replacement": "The reformulation of the conjecture on the residual classes: for every such prime p, some admissible shift d with 0 < d < 2p fires. This uses the full admissible range. A bound on a shorter window would be an additional statement.",
+      "reason": "Specify the existing elementary bound rather than suggest an unproved short window."
+    },
+    {
+      "section": "Appendix C, sieve",
+      "anchor": "Techniques that count the numbers surviving a list of divisibility conditions, descended from the sieve of Eratosthenes for listing primes. The paper uses the word in two roles. As a method (Vaughan 1970; Pomerance and Weingartner 2026) it shows that primes without a solution of the standard shape are rare: the “exceptional set” has density zero. As a target (§4.6) it names what a proof would need: a pointwise sieve statement that among the roughly log p shifted numbers (p + 3)/4, (p + 7)/4, … at least one has a prime factor in a prescribed class, for every prime p rather than for almost all. Known sieve methods lose a positive proportion of the primes at each step, so they deliver the almost-all version but not the pointwise one; that gap is the paper's stated reason the six classes remain open. (A third, purely computational use: the census program “sieves” smallest prime factors as a bookkeeping step.)",
+      "replacement": "Techniques that count the numbers surviving a list of divisibility conditions, descended from the sieve of Eratosthenes for listing primes. The paper uses the word in two roles. As a method (Vaughan 1970; Pomerance and Weingartner 2026), it gives strong upper bounds on the exceptional set of inputs without solutions of the specified shape. As a proposed route in §4.6, a pointwise sieve theorem ensuring a suitable prime-power witness within a short window of shifts would suffice to prove the conjecture. The exact equivalent formulation permits arbitrary divisors of x_d² over the full admissible range 0 < d < 2p. The cited almost-all results do not establish pointwise coverage, and this paper proves no impossibility theorem for every sieve method. A third, computational use occurs when the census program sieves smallest prime factors as a bookkeeping step.",
+      "reason": "Distinguish the exact full-range divisor formulation from a sufficient restricted sieve route; remove the unsupported general claim that sieve methods must lose a fixed proportion at every step."
+    },
+    {
+      "section": "Appendix C, binary quadratic form",
+      "anchor": "The 2026 theorem (FHRSS) counts primes represented this way.",
+      "replacement": "The FHRSS theorem counts primes obtained by scaling and translating primitively represented values, as used in §4.4.",
+      "reason": "The application counts p = 4f_d(u,v) − d, not primes equal to f_d(u,v)."
+    }
+  ]
+}
